@@ -62,7 +62,10 @@ def main(start_url: str, end_url: str, visualize: bool = False, model_type: str 
                 print("Dead end or all links visited!")
                 break
                 
-            texts_to_embed = [item['text_to_embed'] for item in unvisited_data]
+            if model_type == "static":
+                texts_to_embed = [item['title'] for item in unvisited_data]
+            else:
+                texts_to_embed = [item['text_to_embed'] for item in unvisited_data]
             
             print(f"Computing embeddings for {len(unvisited_data)} links...")
             try:
