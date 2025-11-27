@@ -1,0 +1,15 @@
+[project]
+name = "wikipedia-speedrunner"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "lxml>=6.0.2",
+    "model2vec>=0.7.0",
+    "numpy>=2.3.5",
+    "ollama>=0.6.1",
+    "requests>=2.32.5",
+    "selenium>=4.38.0",
+]
