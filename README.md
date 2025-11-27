@@ -1,5 +1,7 @@
 # Wikipedia Speedrunner Bot
 
+**Disclaimer: This README was written by an LLM based on the provided code.**
+
 A Python-based bot that attempts to "speedrun" Wikipedia, navigating from a starting page to a target page using only the links available on the current page. It utilizes semantic embeddings to intelligently choose the most relevant link at each step.
 
 ## Overview
